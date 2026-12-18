@@ -1,0 +1,9 @@
+gretelai/synthetic_text_to_sql (Gretel, 2024), Apache 2.0 (see README.md)
+Repo:     https://huggingface.co/datasets/gretelai/synthetic_text_to_sql
+Revision: 740ab236e64503fba51be1101df7a1be83bf455d
+Downloaded: 2026-12-17
+
+sha256:
+2bee9ac07cf5057d36b5ea30fb47d948697e882f42bd1cc661185396287c0180  synthetic_text_to_sql_train.snappy.parquet
+f2056edcd897db59c89d12bde149a36d4e242ac0d2c6d4d42b1f2bc764318993  synthetic_text_to_sql_test.snappy.parquet
+797067b45a40d981bd9fb5083550a05b0f449134fe3ca118cb40c2030f0fff8f  README.md

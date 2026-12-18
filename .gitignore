@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+
+# Virtual environments
+.venv
+
+# Downloaded Gretel parquet files (re-download and check against data/raw/gretel/SOURCE.txt)
+data/raw/gretel/*.parquet
+
+# Gretel processed data (rebuild with notebooks/1_gretel_audit_data & clean_split labels.ipynb)
+data/processed/gretel/*.jsonl
+
+# Trained LoRA adapters and checkpoints (rebuild with notebooks/3_gretel_finetune.ipynb)
+models/

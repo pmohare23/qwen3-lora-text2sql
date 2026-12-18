@@ -1,0 +1,18 @@
+# notebooks
+jupyter==1.1.1
+pandas==2.3.3
+
+# scorer
+sqlglot==30.41.0
+
+# tests
+pytest==9.2.0
+
+# training (CUDA 13 wheels for torch)
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1+cu130
+transformers==5.20.2
+peft==0.21.3
+trl==1.14.2
+accelerate==1.15.0
+datasets==5.2.0
