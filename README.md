@@ -122,7 +122,7 @@ The SQL is taken from a ```` ```sql ```` block if there is one, otherwise the wh
 
 ## Results (dev, 1,000 questions)
 
-| | 1.7B zero-shot | 1.7B 5-shot | 8B zero-shot | LoRA 4k | LoRA 16k | **LoRA 57k** |
+| | 1.7B zero-shot | 1.7B 5-shot | 8B zero-shot | 1.7B LoRA 4k | 1.7B LoRA 16k | **1.7B LoRA 57k** |
 |---|---|---|---|---|---|---|
 | **Test-suite accuracy** | 49.3% | 50.7% | 59.8% | 59.3% | 62.0% | **64.6%** |
 | Execution accuracy | 61.9% | 62.7% | 74.0% | 69.8% | 74.2% | **76.6%** |
